@@ -1,6 +1,6 @@
 # Josh Gilby
 
-I'm a network automation engineer with 30 years in enterprise and service provider networks. I build automation teams and source-of-truth-driven automation. Most recently I reconfigured about 2,000 devices for a service provider divestiture, from Nautobot, with zero downtime.
+I'm a network automation engineer with 30 years in enterprise and service provider networks. I help organizations move from spreadsheets amd manual operations to source-of-truth-driven automation.
 
 ## What I'm building now
 
