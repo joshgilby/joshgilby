@@ -16,4 +16,4 @@ Python, Nornir, Netmiko, NAPALM, Jinja2, Ansible, gNMI · Nautobot, NetBox, Infr
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/josh-gilby-automator) · [Happy Path Networking](https://github.com/happypathnetworking)
+[LinkedIn](https://www.linkedin.com/in/josh-gilby-automator)
