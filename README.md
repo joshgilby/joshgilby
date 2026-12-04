@@ -8,7 +8,6 @@ I'm a network automation engineer with 30 years in enterprise and service provid
 
 - Install: `pip install "fylgja-core[server]"` (1.1.0 on PyPI, Apache 2.0)
 - Demos: [fylgja-examples](https://github.com/happypathnetworking/fylgja-examples)
-- Why it works the way it does: the [decision log](https://github.com/happypathnetworking/fylgja/blob/main/design/decisions.md)
 
 ## What I work with
 
